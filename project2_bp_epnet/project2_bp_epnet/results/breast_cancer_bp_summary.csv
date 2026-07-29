@@ -1,0 +1,2 @@
+dataset,method,runs,mean_test_accuracy,std_test_accuracy,mean_test_loss,mean_training_seconds
+breast_cancer,fixed_nn_bp,10,0.9959999918937683,0.002760267831200722,0.03831938244402409,0.6980534099857323

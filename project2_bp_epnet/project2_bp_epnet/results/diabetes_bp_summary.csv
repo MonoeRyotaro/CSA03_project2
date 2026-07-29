@@ -1,0 +1,2 @@
+dataset,method,runs,mean_test_accuracy,std_test_accuracy,mean_test_loss,mean_training_seconds
+diabetes,fixed_nn_bp,10,0.645312511920929,0.020164313335869464,0.6131493031978608,0.5756808100151829

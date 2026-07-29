@@ -1,0 +1,2 @@
+dataset,method,runs,mean_test_accuracy,std_test_accuracy,mean_test_loss,mean_hidden_nodes,mean_connections,mean_training_seconds
+diabetes,epnet_coursework,10,0.7937500059604645,0.006588081600150948,0.4686425715684891,6.2,62.0,5.965265520021785

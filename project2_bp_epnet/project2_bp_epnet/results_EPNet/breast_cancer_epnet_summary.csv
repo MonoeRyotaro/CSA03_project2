@@ -1,0 +1,2 @@
+dataset,method,runs,mean_test_accuracy,std_test_accuracy,mean_test_loss,mean_hidden_nodes,mean_connections,mean_training_seconds
+breast_cancer,epnet_coursework,10,0.9977142810821533,0.002950850434310476,0.02852832842618227,2.7,29.7,5.812062950001564
